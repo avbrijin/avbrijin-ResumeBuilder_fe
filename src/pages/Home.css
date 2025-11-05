@@ -1,0 +1,49 @@
+.mainImage {
+  background-image: url("https://www.cpasitesolutions.com/cpa-websites/wp-content/uploads/2024/06/local-seo-for-bookeepers-1.png");
+  background-size: 100%;
+  width: 100%;
+  height: 550px;
+
+  position: relative;
+  background-attachment: fixed;
+}
+
+.content-bg {
+  text-align: center;
+  padding: 50px;
+  border: 2px black solid;
+  width: 500px;
+  position: absolute;
+  margin-top: 150px;
+  margin-left: 550px;
+  background-color: #faebd74a;
+ 
+ 
+}
+
+.btn-make-resume {
+  background-color: rgb(18, 18, 93);
+  border-radius: 5px;
+  color: azure;
+  padding: 2px;
+}
+
+.tools-image{
+
+    height: 400px;
+    width: 500px;
+}
+
+.bg-2{
+
+ 
+ 
+    background: url("https://www.icu.ac.jp/en/assets/img/academics/ph_gs_ma_01.jpg");
+
+     background-size: 100%;
+  width: 100%;
+  height: 550px;
+
+  position: relative;
+   background-attachment: fixed;
+}
